@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ebus Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Ebus Management Based Current Location System</h2>
+
+  <!-- LOGIN / REGISTER SECTION -->
+  <div id="auth-section">
+    <h3>Login / Register</h3>
+    <input id="email" type="email" placeholder="Email">
+    <input id="password" type="password" placeholder="Password">
+    <button onclick="register()">Register</button>
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- DRIVER SECTION -->
+  <div id="driver-section" style="display:none;">
+    <h3>Driver - Post Bus Info</h3>
+    <input id="busNumber" placeholder="Bus Number">
+    <input id="source" placeholder="Source">
+    <input id="destination" placeholder="Destination">
+    <button onclick="shareLocation()">Share Current Location</button>
+    <button onclick="postBusInfo()">Post Info</button>
+  </div>
+
+<!-- USER SECTION -->
+<div id="user-section">
+  <h3>User - Search Bus</h3>
+  <input id="searchSource" placeholder="Enter Source">
+  <input id="searchDestination" placeholder="Enter Destination">
+  <button onclick="searchBus()">Search</button>
+  <ul id="busList"></ul>
+</div>
+  <!-- FIREBASE SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+
+  <!-- YOUR JS FILE -->
+  <script src="script.js"></script>
+
+</body>
+</html>
